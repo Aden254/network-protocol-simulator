@@ -5,7 +5,7 @@ A Java-based discrete event simulator implementing three MAC (Medium Access Cont
 [![Java](https://img.shields.io/badge/Java-17+-orange.svg)](https://www.oracle.com/java/)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-## 🎯 Overview
+##  Overview
 
 This simulator models how different network protocols handle multiple hosts attempting to transmit data simultaneously over a shared channel. It provides detailed performance metrics including throughput, collision rates, and channel utilization.
 
@@ -29,26 +29,26 @@ This simulator models how different network protocols handle multiple hosts atte
 - Random backoff even when channel is clear
 - **Best for:** Wireless networks (e.g., Wi-Fi)
 
-## 🚀 Features
+##  Features
 
-- ✅ Three complete MAC protocol implementations
-- ✅ Discrete event simulation engine
-- ✅ Exponential backoff algorithm (IEEE 802.11 standard)
-- ✅ Comprehensive statistics tracking:
+-  Three complete MAC protocol implementations
+-  Discrete event simulation engine
+-  Exponential backoff algorithm (IEEE 802.11 standard)
+-  Comprehensive statistics tracking:
   - Throughput (successful transmissions/time)
   - Collision rate
   - Channel utilization
   - Average transmission time per frame
-- ✅ Interactive and command-line modes
-- ✅ Protocol comparison tool
-- ✅ Well-documented, object-oriented design
+-  Interactive and command-line modes
+-  Protocol comparison tool
+-  Well-documented, object-oriented design
 
-## 📋 Requirements
+## Requirements
 
 - Java 17 or higher
 - No external dependencies
 
-## 🔧 Installation
+##  Installation
 
 1. **Clone the repository:**
 ```bash
@@ -70,7 +70,7 @@ java networking.Network
 java networking.Network <protocol> <numHosts>
 ```
 
-## 💻 Usage
+##  Usage
 
 ### Interactive Mode
 
@@ -105,7 +105,7 @@ java networking.Network csmaca 15
 | CSMA/CD | `csmacd`, `csma-cd` |
 | CSMA/CA | `csmaca`, `csma-ca` |
 
-## 📊 Example Output
+##  Example Output
 
 ```
 === SIMULATING SLOTTED ALOHA ===
@@ -136,7 +136,7 @@ Total time slots: 15234
 ╚══════════════════════════════════════╝
 ```
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 networking/
@@ -170,7 +170,7 @@ NetworkStatistics
   └── Efficiency metrics
 ```
 
-## 🎓 Technical Details
+##  Technical Details
 
 ### Exponential Backoff Algorithm
 
@@ -210,7 +210,7 @@ Each host maintains a queue of frames to transmit:
 ((Successful + Collisions) / Total Time Slots) × 100%
 ```
 
-## 📈 Performance Comparison
+##  Performance Comparison
 
 Typical results with 10 hosts, 1000 frames each:
 
@@ -228,7 +228,7 @@ Typical results with 10 hosts, 1000 frames each:
 2. **CSMA/CA** has lowest collision rate due to collision avoidance mechanisms
 3. **Slotted ALOHA** is simplest but least efficient for high traffic loads
 
-## 🔬 Educational Value
+##  Educational Value
 
 This project demonstrates:
 
@@ -239,7 +239,7 @@ This project demonstrates:
 - **Performance Analysis:** Throughput, efficiency metrics
 - **Statistics:** Data collection and analysis
 
-## 🛠️ Customization
+##  Customization
 
 ### Modify Frame Count
 
@@ -263,7 +263,7 @@ private static final int DEFAULT_FRAME_SIZE = 1;
 private static final int MAX_FRAME_SIZE = 10;
 ```
 
-## 🐛 Known Limitations
+##  Known Limitations
 
 - Simplified collision detection (no partial packet transmission)
 - Fixed frame sizes (no variable-length packets)
@@ -271,7 +271,7 @@ private static final int MAX_FRAME_SIZE = 10;
 - No packet loss simulation
 - Assumes perfect carrier sensing
 
-## 🚀 Future Enhancements
+##  Future Enhancements
 
 - [ ] Variable frame sizes with priority queuing
 - [ ] Packet loss and error simulation
@@ -281,23 +281,23 @@ private static final int MAX_FRAME_SIZE = 10;
 - [ ] Network topology support (not just shared medium)
 - [ ] Statistical analysis tools (confidence intervals, hypothesis testing)
 
-## 📚 References
+##  References
 
 - IEEE 802.11 Wireless LAN Standard
 - Tanenbaum, A. S. & Wetherall, D. J. (2011). *Computer Networks* (5th ed.)
 - Kurose, J. F. & Ross, K. W. (2017). *Computer Networking: A Top-Down Approach* (7th ed.)
 
-## 👨‍💻 Author
+##  Author
 
 **Aden**
 - GitHub: [@Aden254](https://github.com/Aden254)
-- Portfolio: [your-portfolio.vercel.app](https://your-portfolio.vercel.app)
+- Portfolio: [My Portfolio](https://portfolio-ypfq.vercel.app/)
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - Inspired by classic networking textbooks and IEEE standards
 - Built for educational purposes to demonstrate protocol behavior
